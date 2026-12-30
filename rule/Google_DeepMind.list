@@ -1,7 +1,7 @@
 # Gemini / Google AI，对应 mihomo 的 GEOSITE,google-deepmind，供 Shadowrocket 使用
-# Update 2026-12-26
+# Update 2026-12-30
 # 由 GitHub Action 每天从 https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google-deepmind.list 自动生成，请勿手改
-# 共 61 条
+# 共 63 条
 
 DOMAIN-SUFFIX,ai.dev
 DOMAIN-SUFFIX,ai.google.dev
@@ -61,6 +61,8 @@ DOMAIN-SUFFIX,opal.google
 DOMAIN-SUFFIX,opal.google.com
 DOMAIN,proactivebackend-pa.googleapis.com
 DOMAIN,robinfrontend-pa.googleapis.com
+DOMAIN-SUFFIX,stitch.google.com
+DOMAIN,stitch.googleapis.com
 DOMAIN-SUFFIX,stitch.withgoogle.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
